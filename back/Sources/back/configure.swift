@@ -35,6 +35,8 @@ func configure(_ app: Application) async throws {
     app.migrations.add(CreateMeal())
     app.migrations.add(CreateMealItem())
     app.migrations.add(SeedData())
+    app.migrations.add(CreateActivity())
+    app.migrations.add(CreateNotification())
 
     //register routes
     try routes(app)
