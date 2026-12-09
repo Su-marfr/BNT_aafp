@@ -30,6 +30,7 @@ func configure(_ app: Application) async throws {
     
     //Migrations
     app.migrations.add(CreateUser())
+    app.migrations.add(CreateGoal())
 
     //register routes
     try routes(app)
