@@ -55,6 +55,9 @@ struct ChameleonMascotView: View {
         }
     }
 }
+#Preview {
+    ChameleonMascotView(progress: 0.5)
+}
 
 struct LineShape: Shape {
     func path(in rect: CGRect) -> Path {

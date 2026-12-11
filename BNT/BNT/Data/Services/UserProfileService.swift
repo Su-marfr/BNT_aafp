@@ -82,4 +82,10 @@ final class UserProfileService {
             token: token
         )
     }
+    
+    func markAllNotificationsAsRead(ids: [UUID]) async throws {
+            for id in ids {
+                _ = try await markNotificationAsRead(id: id)
+            }
+        }
 }

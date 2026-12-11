@@ -11,6 +11,5 @@ struct MealsView: View { var body: some View { Text("Meals") } }
 struct MoveView: View { var body: some View { Text("Move") } }
 struct HistoryView: View { var body: some View { Text("History") } }
 struct ProfileView: View { var body: some View { Text("Profile") } }
-struct NotificationsView: View { var body: some View { Text("Notifications") } }
 struct LogMealView: View { var body: some View { Text("Log Meal") } }
 struct LogActivityView: View { var body: some View { Text("Log Activity") } }
