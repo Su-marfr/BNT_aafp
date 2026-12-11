@@ -9,8 +9,8 @@ import SwiftUI
 
 struct LabelButton: View {
     let label: String
-    let labelColor: Color = .bntInk
-    let background: Color = .bntGreen
+    var labelColor: Color = .bntInk
+    var background: Color = .bntGreen
 
     var body: some View {
         Text(label)
