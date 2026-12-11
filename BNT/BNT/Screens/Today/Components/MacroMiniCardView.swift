@@ -27,8 +27,9 @@ struct MacroMiniCardView: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text(title)
-                    .font(.subheadline.weight(.bold))
+                    .font(.system(size: 14).weight(.bold))
                     .foregroundStyle(Color.bntInk)
+//                    .lineLimit(1)
                 Spacer()
                 Text("\(percentage) %")
                     .font(.caption.weight(.bold))
