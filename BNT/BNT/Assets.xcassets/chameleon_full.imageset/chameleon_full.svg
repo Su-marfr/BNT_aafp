@@ -1,0 +1,28 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <path d="M52 104 C28 106, 20 82, 34 72 C46 64, 54 78, 44 85" stroke="#99A865" stroke-width="11" stroke-linecap="round" fill="none" />
+
+  
+  <path d="M50 88 C50 54, 70 36, 96 36 C118 36, 128 50, 128 66 C128 80, 116 86, 102 86 L102 90 C102 108, 86 118, 68 118 C54 118, 50 104, 50 88 Z" fill="#99A865" />
+
+  
+  <path d="M66 117 C66 96, 76 86, 86 90 C94 94, 94 108, 86 115 C80 118, 72 118, 66 117 Z" fill="#CFD5BA" />
+
+  
+  <circle cx="71" cy="43" r="6" fill="#E8722A" />
+  <circle cx="82" cy="36" r="6.5" fill="#E8722A" />
+  <circle cx="95" cy="34" r="6.5" fill="#E8722A" />
+
+  
+  <circle cx="107" cy="57" r="10.5" fill="#F2F1EF" stroke="#191919" stroke-width="3.5" />
+  <circle cx="109" cy="57" r="4.5" fill="#191919" />
+  <circle cx="110.5" cy="55.5" r="1.5" fill="#F2F1EF" />
+
+  
+  <path d="M107 72 C113 75, 119 73, 123 69" stroke="#191919" stroke-width="3.5" stroke-linecap="round" fill="none" />
+
+  
+  <path d="M62 112 L62 126 M55 126 L69 126" stroke="#191919" stroke-width="6.5" stroke-linecap="round" />
+  <path d="M84 112 L84 126 M77 126 L91 126" stroke="#191919" stroke-width="6.5" stroke-linecap="round" />
+
+</svg>
