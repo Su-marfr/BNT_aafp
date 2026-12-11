@@ -10,4 +10,3 @@ import SwiftUI
 
 
 struct HistoryView: View { var body: some View { Text("History") } }
-struct ProfileView: View { var body: some View { Text("Profile") } }
